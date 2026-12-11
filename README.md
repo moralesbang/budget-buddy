@@ -2,6 +2,14 @@
 
 Budget Buddy is a native iPhone app for logging everyday expenses. Enter an expense with the keypad or say something like “I spent $20 on groceries.” Review the details before saving, then see how your spending adds up over the month.
 
+## Demo
+
+[![Animated preview of the spending chart and expense keypad. Open the full demo.](docs/media/budget-buddy-preview.webp)](docs/media/budget-buddy-demo.mp4)
+
+[Open the full demo](docs/media/budget-buddy-demo.mp4) · 38 seconds · Silent MP4
+
+The video has Spanish captions and uses a simulated transcript for voice entry.
+
 ## Why I built it
 
 I built Budget Buddy as a personal portfolio project and a reason to get back into Xcode. I wanted to see how coding agents work on a native iOS app, where the interface, device permissions, and on-device APIs all come into play.
